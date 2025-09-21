@@ -1,0 +1,87 @@
+heap profile:      2:     4168 [    10: 106489983] @ heapprofile
+     0:        0 [     1: 32000000] @ 0x55dcf4933154 0x7fabf6c33ca8 0x7fabf6c33d65 0x55dcf4933721
+     0:        0 [     1: 32000000] @ 0x55dcf4933175 0x7fabf6c33ca8 0x7fabf6c33d65 0x55dcf4933721
+     0:        0 [     1:       15] @ 0x7fabf6cb37aa 0x7fabf6e36e36 0x7fabf6e35502 0x7fabf6e35697 0x7fabf6e1827c 0x7fabf963ffae 0x7fabf964007c 0x7fabf9657470
+     0:        0 [     1:       16] @ 0x7fabf6e367df 0x7fabf6e35406 0x7fabf6e35534 0x7fabf6e35697 0x7fabf6e1827c 0x7fabf963ffae 0x7fabf964007c 0x7fabf9657470
+     0:        0 [     1:  8388608] @ 0x7fabf6e36e5b 0x7fabf6e35502 0x7fabf6e35697 0x7fabf6e1827c 0x7fabf963ffae 0x7fabf964007c 0x7fabf9657470
+     0:        0 [     1:       24] @ 0x7fabf6e3680d 0x7fabf6e35406 0x7fabf6e35534 0x7fabf6e35697 0x7fabf6e1827c 0x7fabf963ffae 0x7fabf964007c 0x7fabf9657470
+     1:       72 [     1:       72] @ 0x7fabf6e363e5 0x7fabf6e36449 0x7fabf6e364f5 0x7fabf6e354e1 0x7fabf6e35697 0x7fabf6e1827c 0x7fabf963ffae 0x7fabf964007c 0x7fabf9657470
+     0:        0 [     1: 32000000] @ 0x55dcf4933196 0x7fabf6c33ca8 0x7fabf6c33d65 0x55dcf4933721
+     1:     4096 [     1:     4096] @ 0x7fabf6c87db3 0x7fabf6c96b49 0x7fabf6c94cc8 0x7fabf6c95767 0x7fabf6c641d2 0x7fabf6c64290 0x7fabf6c6ef99 0x7fabf6c639ab 0x55dcf4933140 0x7fabf6c33ca8 0x7fabf6c33d65 0x55dcf4933721
+     0:        0 [     1:  2097152] @ 0x7fabf6e36e68 0x7fabf6e35502 0x7fabf6e35697 0x7fabf6e1827c 0x7fabf963ffae 0x7fabf964007c 0x7fabf9657470
+
+MAPPED_LIBRARIES:
+55dcf4932000-55dcf4933000 r--p 00000000 00:00 1219092    /home/kali/matmul_pt
+55dcf4933000-55dcf4934000 r-xp 00001000 00:00 1219092    /home/kali/matmul_pt
+55dcf4934000-55dcf4935000 r--p 00002000 00:00 1219092    /home/kali/matmul_pt
+55dcf4935000-55dcf4936000 r--p 00002000 00:00 1219092    /home/kali/matmul_pt
+55dcf4936000-55dcf4937000 rw-p 00003000 00:00 1219092    /home/kali/matmul_pt
+55dd32089000-55dd38f1c000 rw-p 00000000 00:00 0          [heap]
+7fabee0f0000-7fabee200000 rw-p 00000000 00:00 0          
+7fabf62a0000-7fabf6400000 rw-p 00000000 00:00 0          
+7fabf6400000-7fabf649d000 r--p 00000000 00:00 1063347    /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.33
+7fabf649d000-7fabf65c6000 r-xp 0009d000 00:00 1063347    /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.33
+7fabf65c6000-7fabf6654000 r--p 001c6000 00:00 1063347    /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.33
+7fabf6654000-7fabf665f000 r--p 00254000 00:00 1063347    /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.33
+7fabf665f000-7fabf6662000 rw-p 0025f000 00:00 1063347    /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.33
+7fabf6662000-7fabf6666000 rw-p 00000000 00:00 0          
+7fabf6702000-7fabf67a2000 rw-p 00000000 00:00 0          
+7fabf67a2000-7fabf67a6000 r--p 00000000 00:00 1053613    /usr/lib/x86_64-linux-gnu/liblzma.so.5.8.1
+7fabf67a6000-7fabf67c5000 r-xp 00004000 00:00 1053613    /usr/lib/x86_64-linux-gnu/liblzma.so.5.8.1
+7fabf67c5000-7fabf67d1000 r--p 00023000 00:00 1053613    /usr/lib/x86_64-linux-gnu/liblzma.so.5.8.1
+7fabf67d1000-7fabf67d2000 r--p 0002f000 00:00 1053613    /usr/lib/x86_64-linux-gnu/liblzma.so.5.8.1
+7fabf67d2000-7fabf67d3000 rw-p 00030000 00:00 1053613    /usr/lib/x86_64-linux-gnu/liblzma.so.5.8.1
+7fabf67d3000-7fabf67d7000 r--p 00000000 00:00 1047104    /usr/lib/x86_64-linux-gnu/libgcc_s.so.1
+7fabf67d7000-7fabf67fa000 r-xp 00004000 00:00 1047104    /usr/lib/x86_64-linux-gnu/libgcc_s.so.1
+7fabf67fa000-7fabf67fe000 r--p 00027000 00:00 1047104    /usr/lib/x86_64-linux-gnu/libgcc_s.so.1
+7fabf67fe000-7fabf67ff000 r--p 0002b000 00:00 1047104    /usr/lib/x86_64-linux-gnu/libgcc_s.so.1
+7fabf67ff000-7fabf6800000 rw-p 0002c000 00:00 1047104    /usr/lib/x86_64-linux-gnu/libgcc_s.so.1
+7fabf6800000-7fabf681d000 r--p 00000000 00:00 1063344    /usr/lib/x86_64-linux-gnu/libgfortran.so.5.0.0
+7fabf681d000-7fabf6acc000 r-xp 0001d000 00:00 1063344    /usr/lib/x86_64-linux-gnu/libgfortran.so.5.0.0
+7fabf6acc000-7fabf6b01000 r--p 002cc000 00:00 1063344    /usr/lib/x86_64-linux-gnu/libgfortran.so.5.0.0
+7fabf6b01000-7fabf6b02000 r--p 00300000 00:00 1063344    /usr/lib/x86_64-linux-gnu/libgfortran.so.5.0.0
+7fabf6b02000-7fabf6b04000 rw-p 00301000 00:00 1063344    /usr/lib/x86_64-linux-gnu/libgfortran.so.5.0.0
+7fabf6b0a000-7fabf6b1a000 rw-p 00000000 00:00 0          
+7fabf6b1a000-7fabf6b2b000 r--p 00000000 00:00 1113070    /usr/lib/x86_64-linux-gnu/libm.so.6
+7fabf6b2b000-7fabf6ba8000 r-xp 00011000 00:00 1113070    /usr/lib/x86_64-linux-gnu/libm.so.6
+7fabf6ba8000-7fabf6c08000 r--p 0008e000 00:00 1113070    /usr/lib/x86_64-linux-gnu/libm.so.6
+7fabf6c08000-7fabf6c09000 r--p 000ed000 00:00 1113070    /usr/lib/x86_64-linux-gnu/libm.so.6
+7fabf6c09000-7fabf6c0a000 rw-p 000ee000 00:00 1113070    /usr/lib/x86_64-linux-gnu/libm.so.6
+7fabf6c0a000-7fabf6c32000 r--p 00000000 00:00 1113067    /usr/lib/x86_64-linux-gnu/libc.so.6
+7fabf6c32000-7fabf6d97000 r-xp 00028000 00:00 1113067    /usr/lib/x86_64-linux-gnu/libc.so.6
+7fabf6d97000-7fabf6ded000 r--p 0018d000 00:00 1113067    /usr/lib/x86_64-linux-gnu/libc.so.6
+7fabf6ded000-7fabf6df1000 r--p 001e2000 00:00 1113067    /usr/lib/x86_64-linux-gnu/libc.so.6
+7fabf6df1000-7fabf6df3000 rw-p 001e6000 00:00 1113067    /usr/lib/x86_64-linux-gnu/libc.so.6
+7fabf6df3000-7fabf6e00000 rw-p 00000000 00:00 0          
+7fabf6e00000-7fabf6e15000 r--p 00000000 00:00 1054801    /usr/lib/x86_64-linux-gnu/libtcmalloc_and_profiler.so.4.6.13
+7fabf6e15000-7fabf6e3d000 r-xp 00015000 00:00 1054801    /usr/lib/x86_64-linux-gnu/libtcmalloc_and_profiler.so.4.6.13
+7fabf6e3d000-7fabf6e4d000 r--p 0003d000 00:00 1054801    /usr/lib/x86_64-linux-gnu/libtcmalloc_and_profiler.so.4.6.13
+7fabf6e4d000-7fabf6e4e000 r--p 0004c000 00:00 1054801    /usr/lib/x86_64-linux-gnu/libtcmalloc_and_profiler.so.4.6.13
+7fabf6e4e000-7fabf6e4f000 rw-p 0004d000 00:00 1054801    /usr/lib/x86_64-linux-gnu/libtcmalloc_and_profiler.so.4.6.13
+7fabf6e4f000-7fabf7003000 rw-p 00000000 00:00 0          
+7fabf7009000-7fabf701b000 rw-p 00000000 00:00 0          
+7fabf701b000-7fabf701e000 r--p 00000000 00:00 1111829    /usr/lib/x86_64-linux-gnu/libunwind.so.8.1.0
+7fabf701e000-7fabf7029000 r-xp 00003000 00:00 1111829    /usr/lib/x86_64-linux-gnu/libunwind.so.8.1.0
+7fabf7029000-7fabf702c000 r--p 0000e000 00:00 1111829    /usr/lib/x86_64-linux-gnu/libunwind.so.8.1.0
+7fabf702c000-7fabf702d000 r--p 00010000 00:00 1111829    /usr/lib/x86_64-linux-gnu/libunwind.so.8.1.0
+7fabf702d000-7fabf702e000 rw-p 00011000 00:00 1111829    /usr/lib/x86_64-linux-gnu/libunwind.so.8.1.0
+7fabf702e000-7fabf7038000 rw-p 00000000 00:00 0          
+7fabf7038000-7fabf716a000 r--p 00000000 00:00 1214519    /usr/lib/x86_64-linux-gnu/openblas-pthread/libopenblasp-r0.3.29.so
+7fabf716a000-7fabf7173000 r-xp 00132000 00:00 1214519    /usr/lib/x86_64-linux-gnu/openblas-pthread/libopenblasp-r0.3.29.so
+7fabf7173000-7fabf7178000 ---p 0013b000 00:00 1214519    /usr/lib/x86_64-linux-gnu/openblas-pthread/libopenblasp-r0.3.29.so
+7fabf7178000-7fabf9419000 r-xp 00140000 00:00 1214519    /usr/lib/x86_64-linux-gnu/openblas-pthread/libopenblasp-r0.3.29.so
+7fabf9419000-7fabf95da000 r--p 023e1000 00:00 1214519    /usr/lib/x86_64-linux-gnu/openblas-pthread/libopenblasp-r0.3.29.so
+7fabf95da000-7fabf95e0000 r--p 025a2000 00:00 1214519    /usr/lib/x86_64-linux-gnu/openblas-pthread/libopenblasp-r0.3.29.so
+7fabf95e0000-7fabf95fe000 rw-p 025a8000 00:00 1214519    /usr/lib/x86_64-linux-gnu/openblas-pthread/libopenblasp-r0.3.29.so
+7fabf95fe000-7fabf9611000 rw-p 00000000 00:00 0          
+7fabf9614000-7fabf9618000 rw-p 00000000 00:00 0          
+7fabf9621000-7fabf9635000 rw-p 00000000 00:00 0          
+7fabf9635000-7fabf9639000 r--p 00000000 00:00 0          [vvar]
+7fabf9639000-7fabf963b000 r-xp 00000000 00:00 0          [vdso]
+7fabf963b000-7fabf963c000 r--p 00000000 00:00 1113064    /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2
+7fabf963c000-7fabf9664000 r-xp 00001000 00:00 1113064    /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2
+7fabf9664000-7fabf966f000 r--p 00029000 00:00 1113064    /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2
+7fabf966f000-7fabf9671000 r--p 00034000 00:00 1113064    /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2
+7fabf9671000-7fabf9672000 rw-p 00036000 00:00 1113064    /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2
+7fabf9672000-7fabf9673000 rw-p 00000000 00:00 0          
+7ffddc5b0000-7ffddc5d1000 rw-p 00000000 00:00 0          [stack]

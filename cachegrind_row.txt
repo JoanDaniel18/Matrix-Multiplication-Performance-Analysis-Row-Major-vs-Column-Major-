@@ -1,0 +1,120 @@
+--------------------------------------------------------------------------------
+-- Metadata
+--------------------------------------------------------------------------------
+Invocation:       /usr/bin/cg_annotate cachegrind_row.out
+Command:          ./matmul_pt
+Events recorded:  Ir
+Events shown:     Ir
+Event sort order: Ir
+Threshold:        0.1%
+Annotation:       on
+
+--------------------------------------------------------------------------------
+-- Summary
+--------------------------------------------------------------------------------
+Ir____________________ 
+
+3,973,266,182 (100.0%)  PROGRAM TOTALS
+
+--------------------------------------------------------------------------------
+-- File:function summary
+--------------------------------------------------------------------------------
+  Ir__________________________  file:function
+
+< 3,831,451,329 (96.4%, 96.4%)  ???:
+  3,814,917,112 (96.0%)           dgemm_kernel_HASWELL
+      6,834,636  (0.2%)           dgemm_oncopy_HASWELL
+      5,470,678  (0.1%)           ???
+
+<   124,987,715  (3.1%, 99.6%)  /home/kali/c_blas_pretouch.c:
+    124,800,134  (3.1%)           main
+
+<     6,499,648  (0.2%, 99.7%)  ./elf/./elf/dl-lookup.c:
+      4,254,373  (0.1%)           do_lookup_x
+
+--------------------------------------------------------------------------------
+-- Function:file summary
+--------------------------------------------------------------------------------
+  Ir__________________________  function:file
+
+> 3,814,917,112 (96.0%, 96.0%)  dgemm_kernel_HASWELL:???
+
+>   124,800,134  (3.1%, 99.2%)  main:/home/kali/c_blas_pretouch.c
+
+>     6,834,636  (0.2%, 99.3%)  dgemm_oncopy_HASWELL:???
+
+>     5,470,786  (0.1%, 99.5%)  ???:
+      5,470,678  (0.1%)           ???
+
+>     4,390,838  (0.1%, 99.6%)  do_lookup_x:
+      4,254,373  (0.1%)           ./elf/./elf/dl-lookup.c
+
+--------------------------------------------------------------------------------
+-- Annotated source file: ./elf/./elf/dl-lookup.c
+--------------------------------------------------------------------------------
+Unannotated because one or more of these original files are unreadable:
+- ./elf/./elf/dl-lookup.c
+
+--------------------------------------------------------------------------------
+-- Annotated source file: /home/kali/c_blas_pretouch.c
+--------------------------------------------------------------------------------
+Ir_______________ 
+
+-- line 5 ----------------------------------------
+         .         #include <stdint.h>
+         .         #include <string.h>
+         .         #include <cblas.h>
+         .         #include <sys/mman.h>    // madvise
+         .         #include <unistd.h>
+         .         
+         .         static inline double now_sec() {
+         .             struct timespec ts;
+        13 (0.0%)      clock_gettime(CLOCK_MONOTONIC, &ts);
+        22 (0.0%)      return (double)ts.tv_sec + (double)ts.tv_nsec * 1e-9;
+         .         }
+         .         
+         .         // xorshift64* – RNG rápido
+         .         static inline uint64_t xs64(uint64_t *s){
+         .             uint64_t x = *s;
+72,000,000 (1.8%)      x ^= x >> 12; x ^= x << 25; x ^= x >> 27;
+         .             *s = x;
+16,000,003 (0.4%)      return x * 0x2545F4914F6CDD1DULL;
+         .         }
+         .         static inline double rnd01(uint64_t *s){
+24,000,000 (0.6%)      return (xs64(s) >> 11) * (1.0/9007199254740992.0);
+         .         }
+         .         
+         .         // Reserva contigua (alineada)
+         .         static inline double* create_matrix(int n){
+         .             void* p = NULL;
+        20 (0.0%)      if (posix_memalign(&p, 64, (size_t)n*(size_t)n*sizeof(double)) != 0) return NULL;
+         .             return (double*)p;
+         .         }
+         .         
+         .         // Generadores row-major (por defecto)
+         .         static inline void generate_A_row(double* A, int n, uint64_t *seed){
+ 6,400,000 (0.2%)      for (size_t i = 0; i < (size_t)n*(size_t)n; ++i) A[i] = rnd01(seed);
+         .         }
+         .         static inline void generate_B_row(double* B, int n, uint64_t *seed){
+ 6,400,000 (0.2%)      for (size_t i = 0; i < (size_t)n*(size_t)n; ++i) B[i] = rnd01(seed);
+         .         }
+         .         
+         .         // Generadores column-major (para comparar)
+         .         static inline void generate_A_col(double* A, int n, uint64_t *seed){
+         .             for (int j = 0; j < n; ++j)
+         .                 for (int i = 0; i < n; ++i)
+         .                     A[(size_t)j*(size_t)n + (size_t)i] = rnd01(seed);
+         .         }
+         .         static inline void generate_B_col(double* B, int n, uint64_t *seed){
+         .             for (int j = 0; j < n; ++j)
+         .                 for (int i = 0; i < n; ++i)
+         .                     B[(size_t)j*(size_t)n + (size_t)i] = rnd01(seed);
+         .         }
+         .         
+         .         // Pre-touch helper: madvise + touch one double per page
+         9 (0.0%)  static inline void pretouch_pages(double *M, size_t bytes) {
+         6 (0.0%)      if (!M || bytes == 0) return;
+         9 (0.0%)      (void)madvise((void*)M, bytes, MADV_WILLNEED); // hint
+         6 (0.0%)      size_t page_bytes = (size_t)sysconf(_SC_PAGESIZE);
+         3 (0.0%)      size_t step = page_bytes / sizeof(double);
+         6 (0.0%)      if (step < 1) step = 1;

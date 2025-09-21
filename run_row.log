@@ -1,0 +1,40 @@
+run 1
+Starting tracking the heap
+Dumping heap profile to ./matmul_heap_row.0001.heap (101 MB currently in use)
+PROFILE: interrupts/evictions/bytes = 28/0/816
+Dumping heap profile to ./matmul_heap_row.0002.heap (Exiting, 4 kB in use)
+n = 2000
+GT(CB): 0.010794 s, CT(CB): 0.249594 s, MEM: 91.55 MB
+
+run 2
+Starting tracking the heap
+Dumping heap profile to ./matmul_heap_row.0001.heap (101 MB currently in use)
+PROFILE: interrupts/evictions/bytes = 34/0/960
+Dumping heap profile to ./matmul_heap_row.0002.heap (Exiting, 4 kB in use)
+n = 2000
+GT(CB): 0.019787 s, CT(CB): 0.291135 s, MEM: 91.55 MB
+
+run 3
+Starting tracking the heap
+Dumping heap profile to ./matmul_heap_row.0001.heap (101 MB currently in use)
+PROFILE: interrupts/evictions/bytes = 31/0/864
+Dumping heap profile to ./matmul_heap_row.0002.heap (Exiting, 4 kB in use)
+n = 2000
+GT(CB): 0.020458 s, CT(CB): 0.271126 s, MEM: 91.55 MB
+
+run 4
+Starting tracking the heap
+Dumping heap profile to ./matmul_heap_row.0001.heap (101 MB currently in use)
+PROFILE: interrupts/evictions/bytes = 30/0/792
+Dumping heap profile to ./matmul_heap_row.0002.heap (Exiting, 4 kB in use)
+n = 2000
+GT(CB): 0.023320 s, CT(CB): 0.265189 s, MEM: 91.55 MB
+
+run 5
+Starting tracking the heap
+Dumping heap profile to ./matmul_heap_row.0001.heap (101 MB currently in use)
+PROFILE: interrupts/evictions/bytes = 32/0/936
+Dumping heap profile to ./matmul_heap_row.0002.heap (Exiting, 4 kB in use)
+n = 2000
+GT(CB): 0.018911 s, CT(CB): 0.279934 s, MEM: 91.55 MB
+

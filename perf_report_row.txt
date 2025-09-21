@@ -1,0 +1,945 @@
+# To display the perf.data header info, please use --header/--header-only options.
+#
+#
+# Total Lost Samples: 0
+#
+# Samples: 72  of event 'task-clock:ppp'
+# Event count (approx.): 727272720
+#
+# Children      Self  Command    Shared Object            Symbol                                                                         
+# ........  ........  .........  .......................  ...............................................................................
+#
+    43.06%    43.06%  matmul_pt  libopenblasp-r0.3.29.so  [.] dgemm_kernel_HASWELL
+            |          
+            |--1.39%--0x40c00e33e748faf4
+            |          dgemm_kernel_HASWELL
+            |          
+            |--1.39%--0x40be87b66ecee514
+            |          dgemm_kernel_HASWELL
+            |          
+            |--1.39%--0x40bdd9e1f8886b54
+            |          dgemm_kernel_HASWELL
+            |          
+            |--1.39%--0x40bbea37d1147806
+            |          dgemm_kernel_HASWELL
+            |          
+            |--1.39%--0x40b5fef2276de2c3
+            |          dgemm_kernel_HASWELL
+            |          
+            |--1.39%--0x40b420199bb3dba4
+            |          dgemm_kernel_HASWELL
+            |          
+            |--1.39%--0x40b3e8ef8a787c52
+            |          dgemm_kernel_HASWELL
+            |          
+            |--1.39%--0x40b12e6e9d2c77f8
+            |          dgemm_kernel_HASWELL
+            |          
+            |--1.39%--0x40afd074bff15196
+            |          dgemm_kernel_HASWELL
+            |          
+            |--1.39%--0x40ae5ba5e436241f
+            |          dgemm_kernel_HASWELL
+            |          
+            |--1.39%--0x40a66c1f3387dc78
+            |          dgemm_kernel_HASWELL
+            |          
+            |--1.39%--0x40a612641bbcfdec
+            |          dgemm_kernel_HASWELL
+            |          
+            |--1.39%--0x40a35a15a0175ea4
+            |          dgemm_kernel_HASWELL
+            |          
+            |--1.39%--0x40a1c418d6190201
+            |          dgemm_kernel_HASWELL
+            |          
+            |--1.39%--0x409fa40df7e8e4fd
+            |          dgemm_kernel_HASWELL
+            |          
+            |--1.39%--0x409ec4d136c147ce
+            |          dgemm_kernel_HASWELL
+            |          
+            |--1.39%--0x409df8a336cea1b3
+            |          dgemm_kernel_HASWELL
+            |          
+            |--1.39%--0x409c692614d5b02f
+            |          dgemm_kernel_HASWELL
+            |          
+            |--1.39%--0x4099d08fe04e702d
+            |          dgemm_kernel_HASWELL
+            |          
+            |--1.39%--0x4095a28a741ab0ab
+            |          dgemm_kernel_HASWELL
+            |          
+            |--1.39%--0x4091f2fc11a1570a
+            |          dgemm_kernel_HASWELL
+            |          
+            |--1.39%--0x4091868c6371c915
+            |          dgemm_kernel_HASWELL
+            |          
+            |--1.39%--0x40894e53c24021b7
+            |          dgemm_kernel_HASWELL
+            |          
+            |--1.39%--0x4088c8001a425688
+            |          dgemm_kernel_HASWELL
+            |          
+            |--1.39%--0x408877b8b300f764
+            |          dgemm_kernel_HASWELL
+            |          
+            |--1.39%--0x4085a76c8bf0a2a6
+            |          dgemm_kernel_HASWELL
+            |          
+            |--1.39%--0x40859c3efa2c1f80
+            |          dgemm_kernel_HASWELL
+            |          
+            |--1.39%--0x407e090df83582d4
+            |          dgemm_kernel_HASWELL
+            |          
+            |--1.39%--0x407576643f9b9123
+            |          dgemm_kernel_HASWELL
+            |          
+            |--1.39%--0x4068d57c18e50f38
+            |          dgemm_kernel_HASWELL
+            |          
+             --1.39%--0x405166c6c3afb7b0
+                       dgemm_kernel_HASWELL
+
+    38.89%     0.00%  matmul_pt  [unknown]                [.] 0000000000000000
+            |
+            ---0
+               |          
+               |--31.94%--0x7f765517fc67
+               |          |          
+               |           --1.39%--asm_sysvec_call_function_single
+               |                     irqentry_exit_to_user_mode
+               |          
+               |--2.78%--0x7f765517fc6f
+               |          
+               |--2.78%--0x7f765517fc54
+               |          
+                --1.39%--0x7f765517fc69
+
+    31.94%     0.00%  matmul_pt  libopenblasp-r0.3.29.so  [.] 0x00007f765517fc67
+            |
+            ---0x7f765517fc67
+               |          
+                --1.39%--asm_sysvec_call_function_single
+                          irqentry_exit_to_user_mode
+
+    30.56%    30.56%  matmul_pt  libopenblasp-r0.3.29.so  [.] 0x0000000000a07c67
+            |
+            ---0
+               0x7f765517fc67
+
+    12.50%     0.00%  matmul_pt  [kernel.kallsyms]        [k] asm_exc_page_fault
+            |
+            ---asm_exc_page_fault
+               exc_page_fault
+               do_user_addr_fault
+               |          
+                --8.33%--handle_mm_fault
+                          __handle_mm_fault
+                          |          
+                          |--5.56%--do_anonymous_page
+                          |          vma_alloc_folio_noprof
+                          |          folio_alloc_mpol_noprof
+                          |          alloc_pages_mpol_noprof
+                          |          __alloc_pages_noprof
+                          |          get_page_from_freelist
+                          |          |          
+                          |          |--4.17%--prep_new_page
+                          |          |          clear_page_erms
+                          |          |          
+                          |           --1.39%--__rmqueue_pcplist
+                          |                     _raw_spin_unlock_irqrestore
+                          |          
+                           --2.78%--do_wp_page
+                                     ptep_clear_flush
+                                     flush_tlb_mm_range
+                                     on_each_cpu_cond_mask
+                                     smp_call_function_many_cond
+                                     |          
+                                      --1.39%--x2apic_send_IPI_allbutself
+                                                native_write_msr
+
+    12.50%     0.00%  matmul_pt  [kernel.kallsyms]        [k] exc_page_fault
+            |
+            ---exc_page_fault
+               do_user_addr_fault
+               |          
+                --8.33%--handle_mm_fault
+                          __handle_mm_fault
+                          |          
+                          |--5.56%--do_anonymous_page
+                          |          vma_alloc_folio_noprof
+                          |          folio_alloc_mpol_noprof
+                          |          alloc_pages_mpol_noprof
+                          |          __alloc_pages_noprof
+                          |          get_page_from_freelist
+                          |          |          
+                          |          |--4.17%--prep_new_page
+                          |          |          clear_page_erms
+                          |          |          
+                          |           --1.39%--__rmqueue_pcplist
+                          |                     _raw_spin_unlock_irqrestore
+                          |          
+                           --2.78%--do_wp_page
+                                     ptep_clear_flush
+                                     flush_tlb_mm_range
+                                     on_each_cpu_cond_mask
+                                     smp_call_function_many_cond
+                                     |          
+                                      --1.39%--x2apic_send_IPI_allbutself
+                                                native_write_msr
+
+    12.50%     4.17%  matmul_pt  [kernel.kallsyms]        [k] do_user_addr_fault
+            |          
+            |--8.33%--do_user_addr_fault
+            |          handle_mm_fault
+            |          __handle_mm_fault
+            |          |          
+            |          |--5.56%--do_anonymous_page
+            |          |          vma_alloc_folio_noprof
+            |          |          folio_alloc_mpol_noprof
+            |          |          alloc_pages_mpol_noprof
+            |          |          __alloc_pages_noprof
+            |          |          get_page_from_freelist
+            |          |          |          
+            |          |          |--4.17%--prep_new_page
+            |          |          |          clear_page_erms
+            |          |          |          
+            |          |           --1.39%--__rmqueue_pcplist
+            |          |                     _raw_spin_unlock_irqrestore
+            |          |          
+            |           --2.78%--do_wp_page
+            |                     ptep_clear_flush
+            |                     flush_tlb_mm_range
+            |                     on_each_cpu_cond_mask
+            |                     smp_call_function_many_cond
+            |                     |          
+            |                      --1.39%--x2apic_send_IPI_allbutself
+            |                                native_write_msr
+            |          
+            |--2.78%--0x3fe1e9368aa6a873
+            |          pretouch_pages(double*, unsigned long) [clone .part.0] [clone .constprop.0]
+            |          asm_exc_page_fault
+            |          exc_page_fault
+            |          do_user_addr_fault
+            |          
+             --1.39%--main
+                       asm_exc_page_fault
+                       exc_page_fault
+                       do_user_addr_fault
+
+    11.11%     0.00%  matmul_pt  [unknown]                [k] 0x3fe1e9368aa6a873
+            |
+            ---0x3fe1e9368aa6a873
+               |          
+               |--6.94%--pretouch_pages(double*, unsigned long) [clone .part.0] [clone .constprop.0]
+               |          |          
+               |           --5.56%--asm_exc_page_fault
+               |                     exc_page_fault
+               |                     do_user_addr_fault
+               |                     |          
+               |                      --2.78%--handle_mm_fault
+               |                                __handle_mm_fault
+               |                                do_wp_page
+               |                                ptep_clear_flush
+               |                                flush_tlb_mm_range
+               |                                on_each_cpu_cond_mask
+               |                                smp_call_function_many_cond
+               |                                |          
+               |                                 --1.39%--x2apic_send_IPI_allbutself
+               |                                           native_write_msr
+               |          
+                --4.17%--main
+                          asm_exc_page_fault
+                          exc_page_fault
+                          do_user_addr_fault
+                          handle_mm_fault
+                          __handle_mm_fault
+                          do_anonymous_page
+                          vma_alloc_folio_noprof
+                          folio_alloc_mpol_noprof
+                          alloc_pages_mpol_noprof
+                          __alloc_pages_noprof
+                          get_page_from_freelist
+                          |          
+                          |--2.78%--prep_new_page
+                          |          clear_page_erms
+                          |          
+                           --1.39%--__rmqueue_pcplist
+                                     _raw_spin_unlock_irqrestore
+
+     8.33%     0.00%  matmul_pt  [kernel.kallsyms]        [k] handle_mm_fault
+            |
+            ---handle_mm_fault
+               __handle_mm_fault
+               |          
+               |--5.56%--do_anonymous_page
+               |          vma_alloc_folio_noprof
+               |          folio_alloc_mpol_noprof
+               |          alloc_pages_mpol_noprof
+               |          __alloc_pages_noprof
+               |          get_page_from_freelist
+               |          |          
+               |          |--4.17%--prep_new_page
+               |          |          clear_page_erms
+               |          |          
+               |           --1.39%--__rmqueue_pcplist
+               |                     _raw_spin_unlock_irqrestore
+               |          
+                --2.78%--do_wp_page
+                          ptep_clear_flush
+                          flush_tlb_mm_range
+                          on_each_cpu_cond_mask
+                          smp_call_function_many_cond
+                          |          
+                           --1.39%--x2apic_send_IPI_allbutself
+                                     native_write_msr
+
+     8.33%     0.00%  matmul_pt  [kernel.kallsyms]        [k] __handle_mm_fault
+            |
+            ---__handle_mm_fault
+               |          
+               |--5.56%--do_anonymous_page
+               |          vma_alloc_folio_noprof
+               |          folio_alloc_mpol_noprof
+               |          alloc_pages_mpol_noprof
+               |          __alloc_pages_noprof
+               |          get_page_from_freelist
+               |          |          
+               |          |--4.17%--prep_new_page
+               |          |          clear_page_erms
+               |          |          
+               |           --1.39%--__rmqueue_pcplist
+               |                     _raw_spin_unlock_irqrestore
+               |          
+                --2.78%--do_wp_page
+                          ptep_clear_flush
+                          flush_tlb_mm_range
+                          on_each_cpu_cond_mask
+                          smp_call_function_many_cond
+                          |          
+                           --1.39%--x2apic_send_IPI_allbutself
+                                     native_write_msr
+
+     6.94%     0.00%  matmul_pt  matmul_pt                [.] main
+            |
+            ---main
+               asm_exc_page_fault
+               exc_page_fault
+               do_user_addr_fault
+               |          
+                --5.56%--handle_mm_fault
+                          __handle_mm_fault
+                          do_anonymous_page
+                          vma_alloc_folio_noprof
+                          folio_alloc_mpol_noprof
+                          alloc_pages_mpol_noprof
+                          __alloc_pages_noprof
+                          get_page_from_freelist
+                          |          
+                          |--4.17%--prep_new_page
+                          |          clear_page_erms
+                          |          
+                           --1.39%--__rmqueue_pcplist
+                                     _raw_spin_unlock_irqrestore
+
+     6.94%     1.39%  matmul_pt  matmul_pt                [.] pretouch_pages(double*, unsigned long) [clone .part.0] [clone .constprop.0]
+            |          
+            |--5.56%--pretouch_pages(double*, unsigned long) [clone .part.0] [clone .constprop.0]
+            |          asm_exc_page_fault
+            |          exc_page_fault
+            |          do_user_addr_fault
+            |          |          
+            |           --2.78%--handle_mm_fault
+            |                     __handle_mm_fault
+            |                     do_wp_page
+            |                     ptep_clear_flush
+            |                     flush_tlb_mm_range
+            |                     on_each_cpu_cond_mask
+            |                     smp_call_function_many_cond
+            |                     |          
+            |                      --1.39%--x2apic_send_IPI_allbutself
+            |                                native_write_msr
+            |          
+             --1.39%--0x3fe1e9368aa6a873
+                       pretouch_pages(double*, unsigned long) [clone .part.0] [clone .constprop.0]
+
+     5.56%     0.00%  matmul_pt  [kernel.kallsyms]        [k] do_anonymous_page
+            |
+            ---do_anonymous_page
+               vma_alloc_folio_noprof
+               folio_alloc_mpol_noprof
+               alloc_pages_mpol_noprof
+               __alloc_pages_noprof
+               get_page_from_freelist
+               |          
+               |--4.17%--prep_new_page
+               |          clear_page_erms
+               |          
+                --1.39%--__rmqueue_pcplist
+                          _raw_spin_unlock_irqrestore
+
+     5.56%     0.00%  matmul_pt  [kernel.kallsyms]        [k] vma_alloc_folio_noprof
+            |
+            ---vma_alloc_folio_noprof
+               folio_alloc_mpol_noprof
+               alloc_pages_mpol_noprof
+               __alloc_pages_noprof
+               get_page_from_freelist
+               |          
+               |--4.17%--prep_new_page
+               |          clear_page_erms
+               |          
+                --1.39%--__rmqueue_pcplist
+                          _raw_spin_unlock_irqrestore
+
+     5.56%     0.00%  matmul_pt  [kernel.kallsyms]        [k] folio_alloc_mpol_noprof
+            |
+            ---folio_alloc_mpol_noprof
+               alloc_pages_mpol_noprof
+               __alloc_pages_noprof
+               get_page_from_freelist
+               |          
+               |--4.17%--prep_new_page
+               |          clear_page_erms
+               |          
+                --1.39%--__rmqueue_pcplist
+                          _raw_spin_unlock_irqrestore
+
+     5.56%     0.00%  matmul_pt  [kernel.kallsyms]        [k] alloc_pages_mpol_noprof
+            |
+            ---alloc_pages_mpol_noprof
+               __alloc_pages_noprof
+               get_page_from_freelist
+               |          
+               |--4.17%--prep_new_page
+               |          clear_page_erms
+               |          
+                --1.39%--__rmqueue_pcplist
+                          _raw_spin_unlock_irqrestore
+
+     5.56%     0.00%  matmul_pt  [kernel.kallsyms]        [k] __alloc_pages_noprof
+            |
+            ---__alloc_pages_noprof
+               get_page_from_freelist
+               |          
+               |--4.17%--prep_new_page
+               |          clear_page_erms
+               |          
+                --1.39%--__rmqueue_pcplist
+                          _raw_spin_unlock_irqrestore
+
+     5.56%     0.00%  matmul_pt  [kernel.kallsyms]        [k] get_page_from_freelist
+            |
+            ---get_page_from_freelist
+               |          
+               |--4.17%--prep_new_page
+               |          clear_page_erms
+               |          
+                --1.39%--__rmqueue_pcplist
+                          _raw_spin_unlock_irqrestore
+
+     4.17%     4.17%  matmul_pt  [kernel.kallsyms]        [k] clear_page_erms
+            |          
+            |--2.78%--0x3fe1e9368aa6a873
+            |          main
+            |          asm_exc_page_fault
+            |          exc_page_fault
+            |          do_user_addr_fault
+            |          handle_mm_fault
+            |          __handle_mm_fault
+            |          do_anonymous_page
+            |          vma_alloc_folio_noprof
+            |          folio_alloc_mpol_noprof
+            |          alloc_pages_mpol_noprof
+            |          __alloc_pages_noprof
+            |          get_page_from_freelist
+            |          prep_new_page
+            |          clear_page_erms
+            |          
+             --1.39%--main
+                       asm_exc_page_fault
+                       exc_page_fault
+                       do_user_addr_fault
+                       handle_mm_fault
+                       __handle_mm_fault
+                       do_anonymous_page
+                       vma_alloc_folio_noprof
+                       folio_alloc_mpol_noprof
+                       alloc_pages_mpol_noprof
+                       __alloc_pages_noprof
+                       get_page_from_freelist
+                       prep_new_page
+                       clear_page_erms
+
+     4.17%     0.00%  matmul_pt  [kernel.kallsyms]        [k] prep_new_page
+            |
+            ---prep_new_page
+               clear_page_erms
+
+     2.78%     2.78%  matmul_pt  libopenblasp-r0.3.29.so  [.] 0x0000000000a07c54
+            |
+            ---0
+               0x7f765517fc54
+
+     2.78%     2.78%  matmul_pt  libopenblasp-r0.3.29.so  [.] 0x0000000000a07c6f
+            |
+            ---0
+               0x7f765517fc6f
+
+     2.78%     1.39%  matmul_pt  [kernel.kallsyms]        [k] smp_call_function_many_cond
+            |          
+            |--1.39%--smp_call_function_many_cond
+            |          x2apic_send_IPI_allbutself
+            |          native_write_msr
+            |          
+             --1.39%--0x3fe1e9368aa6a873
+                       pretouch_pages(double*, unsigned long) [clone .part.0] [clone .constprop.0]
+                       asm_exc_page_fault
+                       exc_page_fault
+                       do_user_addr_fault
+                       handle_mm_fault
+                       __handle_mm_fault
+                       do_wp_page
+                       ptep_clear_flush
+                       flush_tlb_mm_range
+                       on_each_cpu_cond_mask
+                       smp_call_function_many_cond
+
+     2.78%     0.00%  matmul_pt  [kernel.kallsyms]        [k] do_wp_page
+            |
+            ---do_wp_page
+               ptep_clear_flush
+               flush_tlb_mm_range
+               on_each_cpu_cond_mask
+               smp_call_function_many_cond
+               |          
+                --1.39%--x2apic_send_IPI_allbutself
+                          native_write_msr
+
+     2.78%     0.00%  matmul_pt  [kernel.kallsyms]        [k] ptep_clear_flush
+            |
+            ---ptep_clear_flush
+               flush_tlb_mm_range
+               on_each_cpu_cond_mask
+               smp_call_function_many_cond
+               |          
+                --1.39%--x2apic_send_IPI_allbutself
+                          native_write_msr
+
+     2.78%     0.00%  matmul_pt  [kernel.kallsyms]        [k] flush_tlb_mm_range
+            |
+            ---flush_tlb_mm_range
+               on_each_cpu_cond_mask
+               smp_call_function_many_cond
+               |          
+                --1.39%--x2apic_send_IPI_allbutself
+                          native_write_msr
+
+     2.78%     0.00%  matmul_pt  [kernel.kallsyms]        [k] on_each_cpu_cond_mask
+            |
+            ---on_each_cpu_cond_mask
+               smp_call_function_many_cond
+               |          
+                --1.39%--x2apic_send_IPI_allbutself
+                          native_write_msr
+
+     2.78%     0.00%  matmul_pt  libopenblasp-r0.3.29.so  [.] 0x00007f765517fc54
+            |
+            ---0x7f765517fc54
+
+     2.78%     0.00%  matmul_pt  libopenblasp-r0.3.29.so  [.] 0x00007f765517fc6f
+            |
+            ---0x7f765517fc6f
+
+     1.39%     1.39%  matmul_pt  [kernel.kallsyms]        [k] _raw_spin_unlock_irqrestore
+            |
+            ---0x3fe1e9368aa6a873
+               main
+               asm_exc_page_fault
+               exc_page_fault
+               do_user_addr_fault
+               handle_mm_fault
+               __handle_mm_fault
+               do_anonymous_page
+               vma_alloc_folio_noprof
+               folio_alloc_mpol_noprof
+               alloc_pages_mpol_noprof
+               __alloc_pages_noprof
+               get_page_from_freelist
+               __rmqueue_pcplist
+               _raw_spin_unlock_irqrestore
+
+     1.39%     1.39%  matmul_pt  [kernel.kallsyms]        [k] irqentry_exit_to_user_mode
+            |
+            ---0
+               0x7f765517fc67
+               asm_sysvec_call_function_single
+               irqentry_exit_to_user_mode
+
+     1.39%     1.39%  matmul_pt  [kernel.kallsyms]        [k] native_write_msr
+            |
+            ---0x3fe1e9368aa6a873
+               pretouch_pages(double*, unsigned long) [clone .part.0] [clone .constprop.0]
+               asm_exc_page_fault
+               exc_page_fault
+               do_user_addr_fault
+               handle_mm_fault
+               __handle_mm_fault
+               do_wp_page
+               ptep_clear_flush
+               flush_tlb_mm_range
+               on_each_cpu_cond_mask
+               smp_call_function_many_cond
+               x2apic_send_IPI_allbutself
+               native_write_msr
+
+     1.39%     1.39%  matmul_pt  [kernel.kallsyms]        [k] arch_check_zapped_pte
+            |
+            ---0x7f765517e9fe
+               syscall
+               entry_SYSCALL_64_after_hwframe
+               do_syscall_64
+               __x64_sys_munmap
+               __vm_munmap
+               do_vmi_munmap
+               do_vmi_align_munmap
+               vms_complete_munmap_vmas
+               vms_clear_ptes
+               unmap_vmas
+               unmap_page_range
+               arch_check_zapped_pte
+
+     1.39%     1.39%  matmul_pt  libopenblasp-r0.3.29.so  [.] dgemm_beta_HASWELL
+            |
+            ---0x7f7655031cc1
+               dgemm_beta_HASWELL
+
+     1.39%     1.39%  matmul_pt  libopenblasp-r0.3.29.so  [.] 0x0000000000a07c69
+            |
+            ---0
+               0x7f765517fc69
+
+     1.39%     0.00%  matmul_pt  libopenblasp-r0.3.29.so  [.] 0x00007f765517e9fe
+            |
+            ---0x7f765517e9fe
+               syscall
+               entry_SYSCALL_64_after_hwframe
+               do_syscall_64
+               __x64_sys_munmap
+               __vm_munmap
+               do_vmi_munmap
+               do_vmi_align_munmap
+               vms_complete_munmap_vmas
+               vms_clear_ptes
+               unmap_vmas
+               unmap_page_range
+               arch_check_zapped_pte
+
+     1.39%     0.00%  matmul_pt  libc.so.6                [.] syscall
+            |
+            ---syscall
+               entry_SYSCALL_64_after_hwframe
+               do_syscall_64
+               __x64_sys_munmap
+               __vm_munmap
+               do_vmi_munmap
+               do_vmi_align_munmap
+               vms_complete_munmap_vmas
+               vms_clear_ptes
+               unmap_vmas
+               unmap_page_range
+               arch_check_zapped_pte
+
+     1.39%     0.00%  matmul_pt  [kernel.kallsyms]        [k] entry_SYSCALL_64_after_hwframe
+            |
+            ---entry_SYSCALL_64_after_hwframe
+               do_syscall_64
+               __x64_sys_munmap
+               __vm_munmap
+               do_vmi_munmap
+               do_vmi_align_munmap
+               vms_complete_munmap_vmas
+               vms_clear_ptes
+               unmap_vmas
+               unmap_page_range
+               arch_check_zapped_pte
+
+     1.39%     0.00%  matmul_pt  [kernel.kallsyms]        [k] do_syscall_64
+            |
+            ---do_syscall_64
+               __x64_sys_munmap
+               __vm_munmap
+               do_vmi_munmap
+               do_vmi_align_munmap
+               vms_complete_munmap_vmas
+               vms_clear_ptes
+               unmap_vmas
+               unmap_page_range
+               arch_check_zapped_pte
+
+     1.39%     0.00%  matmul_pt  [kernel.kallsyms]        [k] __x64_sys_munmap
+            |
+            ---__x64_sys_munmap
+               __vm_munmap
+               do_vmi_munmap
+               do_vmi_align_munmap
+               vms_complete_munmap_vmas
+               vms_clear_ptes
+               unmap_vmas
+               unmap_page_range
+               arch_check_zapped_pte
+
+     1.39%     0.00%  matmul_pt  [kernel.kallsyms]        [k] __vm_munmap
+            |
+            ---__vm_munmap
+               do_vmi_munmap
+               do_vmi_align_munmap
+               vms_complete_munmap_vmas
+               vms_clear_ptes
+               unmap_vmas
+               unmap_page_range
+               arch_check_zapped_pte
+
+     1.39%     0.00%  matmul_pt  [kernel.kallsyms]        [k] asm_sysvec_call_function_single
+            |
+            ---asm_sysvec_call_function_single
+               irqentry_exit_to_user_mode
+
+     1.39%     0.00%  matmul_pt  [kernel.kallsyms]        [k] do_vmi_munmap
+            |
+            ---do_vmi_munmap
+               do_vmi_align_munmap
+               vms_complete_munmap_vmas
+               vms_clear_ptes
+               unmap_vmas
+               unmap_page_range
+               arch_check_zapped_pte
+
+     1.39%     0.00%  matmul_pt  [kernel.kallsyms]        [k] do_vmi_align_munmap
+            |
+            ---do_vmi_align_munmap
+               vms_complete_munmap_vmas
+               vms_clear_ptes
+               unmap_vmas
+               unmap_page_range
+               arch_check_zapped_pte
+
+     1.39%     0.00%  matmul_pt  [kernel.kallsyms]        [k] vms_complete_munmap_vmas
+            |
+            ---vms_complete_munmap_vmas
+               vms_clear_ptes
+               unmap_vmas
+               unmap_page_range
+               arch_check_zapped_pte
+
+     1.39%     0.00%  matmul_pt  [kernel.kallsyms]        [k] vms_clear_ptes
+            |
+            ---vms_clear_ptes
+               unmap_vmas
+               unmap_page_range
+               arch_check_zapped_pte
+
+     1.39%     0.00%  matmul_pt  [kernel.kallsyms]        [k] unmap_vmas
+            |
+            ---unmap_vmas
+               unmap_page_range
+               arch_check_zapped_pte
+
+     1.39%     1.39%  matmul_pt  libopenblasp-r0.3.29.so  [.] dgemm_itcopy_HASWELL
+            |
+            ---0x7f7655031eb0
+               dgemm_itcopy_HASWELL
+
+     1.39%     0.00%  matmul_pt  [kernel.kallsyms]        [k] __rmqueue_pcplist
+            |
+            ---__rmqueue_pcplist
+               _raw_spin_unlock_irqrestore
+
+     1.39%     0.00%  matmul_pt  [kernel.kallsyms]        [k] unmap_page_range
+            |
+            ---unmap_page_range
+               arch_check_zapped_pte
+
+     1.39%     0.00%  matmul_pt  [kernel.kallsyms]        [k] x2apic_send_IPI_allbutself
+            |
+            ---x2apic_send_IPI_allbutself
+               native_write_msr
+
+     1.39%     0.00%  matmul_pt  libopenblasp-r0.3.29.so  [.] 0x00007f7655031cc1
+            |
+            ---0x7f7655031cc1
+               dgemm_beta_HASWELL
+
+     1.39%     0.00%  matmul_pt  libopenblasp-r0.3.29.so  [.] 0x00007f7655031eb0
+            |
+            ---0x7f7655031eb0
+               dgemm_itcopy_HASWELL
+
+     1.39%     0.00%  matmul_pt  [unknown]                [.] 0x4068d57c18e50f38
+            |
+            ---0x4068d57c18e50f38
+               dgemm_kernel_HASWELL
+
+     1.39%     0.00%  matmul_pt  [unknown]                [.] 0x407e090df83582d4
+            |
+            ---0x407e090df83582d4
+               dgemm_kernel_HASWELL
+
+     1.39%     0.00%  matmul_pt  [unknown]                [.] 0x4085a76c8bf0a2a6
+            |
+            ---0x4085a76c8bf0a2a6
+               dgemm_kernel_HASWELL
+
+     1.39%     0.00%  matmul_pt  [unknown]                [.] 0x408877b8b300f764
+            |
+            ---0x408877b8b300f764
+               dgemm_kernel_HASWELL
+
+     1.39%     0.00%  matmul_pt  [unknown]                [.] 0x4088c8001a425688
+            |
+            ---0x4088c8001a425688
+               dgemm_kernel_HASWELL
+
+     1.39%     0.00%  matmul_pt  [unknown]                [.] 0x40894e53c24021b7
+            |
+            ---0x40894e53c24021b7
+               dgemm_kernel_HASWELL
+
+     1.39%     0.00%  matmul_pt  libopenblasp-r0.3.29.so  [.] 0x00007f765517fc69
+            |
+            ---0x7f765517fc69
+
+     1.39%     0.00%  matmul_pt  [unknown]                [.] 0x405166c6c3afb7b0
+            |
+            ---0x405166c6c3afb7b0
+               dgemm_kernel_HASWELL
+
+     1.39%     0.00%  matmul_pt  [unknown]                [.] 0x407576643f9b9123
+            |
+            ---0x407576643f9b9123
+               dgemm_kernel_HASWELL
+
+     1.39%     0.00%  matmul_pt  [unknown]                [.] 0x40859c3efa2c1f80
+            |
+            ---0x40859c3efa2c1f80
+               dgemm_kernel_HASWELL
+
+     1.39%     0.00%  matmul_pt  [unknown]                [.] 0x4091868c6371c915
+            |
+            ---0x4091868c6371c915
+               dgemm_kernel_HASWELL
+
+     1.39%     0.00%  matmul_pt  [unknown]                [.] 0x4091f2fc11a1570a
+            |
+            ---0x4091f2fc11a1570a
+               dgemm_kernel_HASWELL
+
+     1.39%     0.00%  matmul_pt  [unknown]                [.] 0x4095a28a741ab0ab
+            |
+            ---0x4095a28a741ab0ab
+               dgemm_kernel_HASWELL
+
+     1.39%     0.00%  matmul_pt  [unknown]                [.] 0x4099d08fe04e702d
+            |
+            ---0x4099d08fe04e702d
+               dgemm_kernel_HASWELL
+
+     1.39%     0.00%  matmul_pt  [unknown]                [.] 0x409c692614d5b02f
+            |
+            ---0x409c692614d5b02f
+               dgemm_kernel_HASWELL
+
+     1.39%     0.00%  matmul_pt  [unknown]                [.] 0x409df8a336cea1b3
+            |
+            ---0x409df8a336cea1b3
+               dgemm_kernel_HASWELL
+
+     1.39%     0.00%  matmul_pt  [unknown]                [.] 0x409ec4d136c147ce
+            |
+            ---0x409ec4d136c147ce
+               dgemm_kernel_HASWELL
+
+     1.39%     0.00%  matmul_pt  [unknown]                [.] 0x409fa40df7e8e4fd
+            |
+            ---0x409fa40df7e8e4fd
+               dgemm_kernel_HASWELL
+
+     1.39%     0.00%  matmul_pt  [unknown]                [.] 0x40a1c418d6190201
+            |
+            ---0x40a1c418d6190201
+               dgemm_kernel_HASWELL
+
+     1.39%     0.00%  matmul_pt  [unknown]                [.] 0x40a35a15a0175ea4
+            |
+            ---0x40a35a15a0175ea4
+               dgemm_kernel_HASWELL
+
+     1.39%     0.00%  matmul_pt  [unknown]                [.] 0x40a612641bbcfdec
+            |
+            ---0x40a612641bbcfdec
+               dgemm_kernel_HASWELL
+
+     1.39%     0.00%  matmul_pt  [unknown]                [.] 0x40a66c1f3387dc78
+            |
+            ---0x40a66c1f3387dc78
+               dgemm_kernel_HASWELL
+
+     1.39%     0.00%  matmul_pt  [unknown]                [.] 0x40ae5ba5e436241f
+            |
+            ---0x40ae5ba5e436241f
+               dgemm_kernel_HASWELL
+
+     1.39%     0.00%  matmul_pt  [unknown]                [.] 0x40afd074bff15196
+            |
+            ---0x40afd074bff15196
+               dgemm_kernel_HASWELL
+
+     1.39%     0.00%  matmul_pt  [unknown]                [.] 0x40b12e6e9d2c77f8
+            |
+            ---0x40b12e6e9d2c77f8
+               dgemm_kernel_HASWELL
+
+     1.39%     0.00%  matmul_pt  [unknown]                [.] 0x40b3e8ef8a787c52
+            |
+            ---0x40b3e8ef8a787c52
+               dgemm_kernel_HASWELL
+
+     1.39%     0.00%  matmul_pt  [unknown]                [.] 0x40b420199bb3dba4
+            |
+            ---0x40b420199bb3dba4
+               dgemm_kernel_HASWELL
+
+     1.39%     0.00%  matmul_pt  [unknown]                [.] 0x40b5fef2276de2c3
+            |
+            ---0x40b5fef2276de2c3
+               dgemm_kernel_HASWELL
+
+     1.39%     0.00%  matmul_pt  [unknown]                [.] 0x40bbea37d1147806
+            |
+            ---0x40bbea37d1147806
+               dgemm_kernel_HASWELL
+
+     1.39%     0.00%  matmul_pt  [unknown]                [.] 0x40bdd9e1f8886b54
+            |
+            ---0x40bdd9e1f8886b54
+               dgemm_kernel_HASWELL
+
+     1.39%     0.00%  matmul_pt  [unknown]                [.] 0x40be87b66ecee514
+            |
+            ---0x40be87b66ecee514
+               dgemm_kernel_HASWELL
+
+     1.39%     0.00%  matmul_pt  [unknown]                [.] 0x40c00e33e748faf4
+            |
+            ---0x40c00e33e748faf4
+               dgemm_kernel_HASWELL
+
+
+
+#
+# (Tip: Use --symfs <dir> if your symbol files are in non-standard locations)
+#
